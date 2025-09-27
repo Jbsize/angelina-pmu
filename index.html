@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angelina Scherbakova — Перманентный макияж | Губы • Брови • Подводка</title>
+    <meta name="description" content="Angelina Scherbakova — сертифицированный мастер перманентного макияжа. Естественные губы, точный микроблейдинг и мягкая подводка. Портфолио, видео и контакты через WhatsApp/Telegram/Instagram/VK.">
+    <meta property="og:title" content="Angelina Scherbakova — Перманентный макияж">
+    <meta property="og:description" content="Сертифицированный мастер перманентного макияжа, специализация: естественные губы, брови и подводка.">
+    <meta property="og:image" content="images/photo_2025-09-21_09-35-36.jpg">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 fill=%225B1017%22>A</text></svg>">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#5B1017',
+                        secondary: '#7C1B24',
+                        dark: '#3A0A0D',
+                        black: '#0A0A0A',
+                        light: '#F7F4F3',
+                    },
+                    fontFamily: {
+                        heading: ['"Cormorant Garamond"', 'serif'],
+                        body: ['"Montserrat"', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #0A0A0A;
+            color: #F7F4F3;
+        }
+        .hero-gradient {
+            background: linear-gradient(90deg, #3A0A0D 0%, #5B1017 100%);
+        }
+        .icon-circle {
+            transition: transform .3s ease, box-shadow .3s ease;
+        }
+        .icon-circle:hover {
+            transform: scale(1.06) translateY(-6px);
+            box-shadow: 0 12px 30px rgba(124,27,36,0.25);
+        }
+        @keyframes pulseOnce {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.06); }
+            100% { transform: scale(1); }
+        }
+        .icon-circle:hover {
+            animation: pulseOnce .7s ease 1;
+        }
+        .gallery-item {
+            transition: transform .25s ease, opacity .25s ease;
+        }
+        .gallery-item:hover .overlay {
+            opacity: 1;
+            transform: translateY(-6px);
+        }
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 1px;
+            bottom: -2px;
+            left: 0;
+            background-color: #7C1B24;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        .active::after {
+            width: 100%;
+        }
+        .contact-btn {
+            border: 1px solid rgba(247,244,243,0.06);
+            transition: all 0.3s ease;
+        }
+        .contact-btn:hover {
+            background-color: #7C1B24;
+            color: #F7F4F3;
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-black bg-opacity-90 z-50 py-4 px-6">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <div class="text-light font-heading text-xl">Angelina Scherbakova</div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="nav-link text-light">Главная</a>
+                <a href="#about" class="nav-link text-light">Обо мне</a>
+                <a href="#works" class="nav-link text-light">Работы</a>
+                <a href="#reviews" class="nav-link text-light">Отзывы</a>
+                <a href="#contact" class="nav-link text-light">Контакты</a>
+            </div>
+            <button class="md:hidden text-light">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient min-h-screen flex items-center pt-20 px-6">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div class="text-center md:text-left" data-aos="fade-right">
+                <h1 class="font-heading text-4xl md:text-5xl lg:text-6xl mb-4">Angelina Scherbakova</h1>
+                <h2 class="font-heading text-xl md:text-2xl text-secondary mb-8">Мастер перманентного макияжа</h2>
+                
+                <div class="flex justify-center md:justify-start space-x-6 mb-8">
+                    <div class="icon-circle w-20 h-20 rounded-full bg-dark flex items-center justify-center cursor-pointer" data-aos="fade-up" data-aos-delay="100">
+                        <i data-feather="smile" class="text-light w-8 h-8"></i>
+                    </div>
+                    <div class="icon-circle w-20 h-20 rounded-full bg-dark flex items-center justify-center cursor-pointer" data-aos="fade-up" data-aos-delay="200">
+                        <i data-feather="eye" class="text-light w-8 h-8"></i>
+                    </div>
+                    <div class="icon-circle w-20 h-20 rounded-full bg-dark flex items-center justify-center cursor-pointer" data-aos="fade-up" data-aos-delay="300">
+                        <i data-feather="feather" class="text-light w-8 h-8"></i>
+                    </div>
+                </div>
+                
+                <div class="flex flex-wrap justify-center md:justify-start gap-3 mb-12">
+                    <a href="https://wa.me/79526085865" class="contact-btn px-4 py-2 rounded-full text-light flex items-center gap-2">
+                        <i data-feather="message-circle" class="w-4 h-4"></i> WhatsApp
+                    </a>
+                    <a href="https://t.me/+79526085865" class="contact-btn px-4 py-2 rounded-full text-light flex items-center gap-2">
+                        <i data-feather="send" class="w-4 h-4"></i> Telegram
+                    </a>
+                    <a href="tel:+79526085865" class="contact-btn px-4 py-2 rounded-full text-light flex items-center gap-2">
+                        <i data-feather="phone" class="w-4 h-4"></i> +7 952 608-58-65
+                    </a>
+                </div>
+            </div>
+            
+            <div class="relative" data-aos="fade-left">
+                <div class="absolute inset-0 bg-primary opacity-10 rounded-full blur-xl"></div>
+                <img src="images/photo_2025-09-21_09-35-36.jpg" alt="Angelina Scherbakova portrait" class="relative w-full max-w-md mx-auto rounded-full border-4 border-primary">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-6 bg-black">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="font-heading text-3xl md:text-4xl text-center mb-16" data-aos="fade-up">Обо мне</h2>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="flex justify-center" data-aos="fade-right">
+                    <img src="images/IMG_4666.PNG" alt="Angelina working" class="w-64 h-64 rounded-full object-cover border-4 border-primary">
+                </div>
+                
+                <div data-aos="fade-left">
+                    <p class="mb-6">Я Анджелина — сертифицированный мастер перманентного макияжа, специализирующийся на натуральных результатах и безопасных для кожи техниках. Я специализируюсь на макияже губ, бровей и подводке для глаз. Я сочетаю эстетическое чувство с точной техникой для создания тонких и стойких улучшений.</p>
+                    <p class="mb-6">Обладая более чем 5-летним опытом работы и профессиональной сертификацией, я гарантирую высочайшее качество работы, комфорт и удовлетворенность клиентов.</p>
+                    
+                    <div class="flex flex-wrap gap-4 mt-8">
+                        <div class="flex items-center gap-2">
+                            <i data-feather="award" class="text-primary"></i>
+                            <span>Сертифицированный специалист</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i data-feather="clock" class="text-primary"></i>
+                            <span>Опыт 5+ лет</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i data-feather="heart" class="text-primary"></i>
+                            <span>Естественные результаты</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Works Section -->
+    <section id="works" class="py-20 px-6 bg-dark">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="font-heading text-3xl md:text-4xl text-center mb-16" data-aos="fade-up">Работы</h2>
+            
+            <div class="flex justify-center gap-6 mb-12" data-aos="fade-up">
+                <button class="icon-circle flex flex-col items-center justify-center w-24 h-24 rounded-full bg-primary text-light">
+                    <i data-feather="smile" class="w-8 h-8 mb-2"></i>
+                    <span class="text-xs">Губы</span>
+                </button>
+                <button class="icon-circle flex flex-col items-center justify-center w-24 h-24 rounded-full bg-primary text-light">
+                    <i data-feather="eye" class="w-8 h-8 mb-2"></i>
+                    <span class="text-xs">Брови</span>
+                </button>
+                <button class="icon-circle flex flex-col items-center justify-center w-24 h-24 rounded-full bg-primary text-light">
+                    <i data-feather="feather" class="w-8 h-8 mb-2"></i>
+                    <span class="text-xs">Подводка</span>
+                </button>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="gallery-item relative overflow-hidden rounded-lg" data-aos="fade-up">
+                    <img src="images/IMG_0180.JPG" alt="Lip work example" class="w-full h-80 object-cover">
+                    <div class="overlay absolute inset-0 bg-black bg-opacity-60 flex flex-col justify-end p-4 opacity-0 transition-all duration-300">
+                        <span class="text-light font-medium">Lips</span>
+                        <span class="text-light text-sm">2024</span>
+                    </div>
+                </div>
+                <div class="gallery-item relative overflow-hidden rounded-lg" data-aos="fade-up" data-aos-delay="100">
+                    <img src="images/IMG_8973.jpg" alt="Brow work example" class="w-full h-80 object-cover">
+                    <div class="overlay absolute inset-0 bg-black bg-opacity-60 flex flex-col justify-end p-4 opacity-0 transition-all duration-300">
+                        <span class="text-light font-medium">Brows</span>
+                        <span class="text-light text-sm">2024</span>
+                    </div>
+                </div>
+                <div class="gallery-item relative overflow-hidden rounded-lg" data-aos="fade-up" data-aos-delay="200">
+                    <img src="images/IMG_0168.jpg" alt="Eyeliner work example" class="w-full h-80 object-cover">
+                    <div class="overlay absolute inset-0 bg-black bg-opacity-60 flex flex-col justify-end p-4 opacity-0 transition-all duration-300">
+                        <span class="text-light font-medium">Eyeliner</span>
+                        <span class="text-light text-sm">2023</span>
+                    </div>
+                </div>
+                <div class="gallery-item relative overflow-hidden rounded-lg" data-aos="fade-up">
+                    <img src="images/IMG_4163.PNG" alt="Lip work example" class="w-full h-80 object-cover">
+                    <div class="overlay absolute inset-0 bg-black bg-opacity-60 flex flex-col justify-end p-4 opacity-0 transition-all duration-300">
+                        <span class="text-light font-medium">Lips</span>
+                        <span class="text-light text-sm">2023</span>
+                    </div>
+                </div>
+                <div class="gallery-item relative overflow-hidden rounded-lg" data-aos="fade-up" data-aos-delay="100">
+                    <img src="images/IMG_3321.jpg" alt="Brow work example" class="w-full h-80 object-cover">
+                    <div class="overlay absolute inset-0 bg-black bg-opacity-60 flex flex-col justify-end p-4 opacity-0 transition-all duration-300">
+                        <span class="text-light font-medium">Brows</span>
+                        <span class="text-light text-sm">2023</span>
+                    </div>
+                </div>
+                <div class="gallery-item relative overflow-hidden rounded-lg" data-aos="fade-up" data-aos-delay="200">
+                    <img src="images/IMG_0197.JPG" alt="Eyeliner work example" class="w-full h-80 object-cover">
+                    <div class="overlay absolute inset-0 bg-black bg-opacity-60 flex flex-col justify-end p-4 opacity-0 transition-all duration-300">
+                        <span class="text-light font-medium">Eyeliner</span>
+                        <span class="text-light text-sm">2023</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="py-20 px-6 bg-black">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="font-heading text-3xl md:text-4xl text-center mb-16" data-aos="fade-up">Видео процесса</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Видео 1 -->
+                <div class="relative overflow-hidden rounded-lg" data-aos="fade-up">
+                    <div class="aspect-w-16 aspect-h-9 bg-dark">
+                        <video class="w-full h-full object-cover" controls muted playsinline>
+                            <source src="Video\lv_0_20250920144115.mp4" type="video/mp4">
+                            Ваш браузер не поддерживает видео.
+                        </video>
+                    </div>
+                    <div class="mt-3">
+                        <h3 class="text-light font-medium">Процесс работы</h3>
+                        <p class="text-light text-sm opacity-70">2024</p>
+                    </div>
+                </div>
+
+                <!-- Видео 2 -->
+                <div class="relative overflow-hidden rounded-lg" data-aos="fade-up" data-aos-delay="100">
+                    <div class="aspect-w-16 aspect-h-9 bg-dark">
+                        <video class="w-full h-full object-cover" controls muted playsinline>
+                            <source src="Video\video_2025-09-21_09-50-19.mp4" type="video/mp4">
+                            Ваш браузер не поддерживает видео.
+                        </video>
+                    </div>
+                    <div class="mt-3">
+                        <h3 class="text-light font-medium">Перманент губ</h3>
+                        <p class="text-light text-sm opacity-70">2023</p>
+                    </div>
+                </div>
+
+                <!-- Видео 3 -->
+                <div class="relative overflow-hidden rounded-lg" data-aos="fade-up" data-aos-delay="200">
+                    <div class="aspect-w-16 aspect-h-9 bg-dark">
+                        <video class="w-full h-full object-cover" controls muted playsinline>
+                            <source src="Video\video_2025-09-21_11-58-02.mp4" type="video/mp4">
+                            Ваш браузер не поддерживает видео.
+                        </video>
+                    </div>
+                    <div class="mt-3">
+                        <h3 class="text-light font-medium">Перманент бровей</h3>
+                        <p class="text-light text-sm opacity-70">2023</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="py-20 px-6 bg-primary">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="font-heading text-3xl md:text-4xl text-center mb-16" data-aos="fade-up">Отзывы клиентов</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-dark p-6 rounded-lg" data-aos="fade-up">
+                    <div class="flex mb-4">
+                        <i data-feather="star" class="text-light w-4 h-4"></i>
+                        <i data-feather="star" class="text-light w-4 h-4"></i>
+                        <i data-feather="star" class="text-light w-4 h-4"></i>
+                        <i data-feather="star" class="text-light w-4 h-4"></i>
+                        <i data-feather="star" class="text-light w-4 h-4"></i>
+                    </div>
+                    <p class="text-light mb-4">"Обожаю свои губы — выглядят естественно и держатся долго. Ангелина — настоящий профессионал!"</p>
+                    <p class="text-light text-sm opacity-80">— M., 2024</p>
+                </div>
+                <div class="bg-dark p-6 rounded-lg" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex mb-4">
+                        <i data-feather="star" class="text-light w-4 h-4"></i>
+                        <i data-feather="star" class="text-light w-4 h-4"></i>
+                        <i data-feather="star" class="text-light w-4 h-4"></i>
+                        <i data-feather="star" class="text-light w-4 h-4"></i>
+                        <i data-feather="star" class="text-light w-4 h-4"></i>
+                    </div>
+                    <p class="text-light mb-4">"Мои брови выглядят идеально каждый день. Аккуратная, точная и красивая работа."</p>
+                    <p class="text-light text-sm opacity-80">— A., 2023</p>
+                </div>
+                <div class="bg-dark p-6 rounded-lg" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex mb-4">
+                        <i data-feather="star" class="text-light w-4 h-4"></i>
+                        <i data-feather="star" class="text-light w-4 h-4"></i>
+                        <i data-feather="star" class="text-light w-4 h-4"></i>
+                        <i data-feather="star" class="text-light w-4 h-4"></i>
+                        <i data-feather="star" class="text-light w-4 h-4"></i>
+                    </div>
+                    <p class="text-light mb-4">"Подводка именно такая, как я хотела — ненавязчивая, но подчеркивающая глаза!"</p>
+                    <p class="text-light text-sm opacity-80">— K., 2023</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-6 bg-black">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="font-heading text-3xl md:text-4xl text-center mb-16" data-aos="fade-up">Контакты</h2>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div data-aos="fade-right">
+                    <h3 class="font-heading text-2xl mb-6">Свяжитесь со мной</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-3">
+                            <i data-feather="phone" class="text-primary"></i>
+                            <a href="tel:+79526085865" class="text-light hover:text-primary transition">+7 952 608-58-65</a>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i data-feather="clock" class="text-primary"></i>
+                            <span class="text-light">Ежедневно: 9:00 - 17:00</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i data-feather="map-pin" class="text-primary"></i>
+                            <span class="text-light">Новошахтинск, проспект Ленина 7</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8">
+                        <h4 class="font-heading text-xl mb-4">Социальные сети</h4>
+                        <div class="flex gap-4">
+                            <a href="https://www.instagram.com/a_s_h_l_e_y__li?igsh=MXZ6eHowdmRhYjZoaQ%3D%3D&utm_source=qr" class="contact-btn w-10 h-10 rounded-full flex items-center justify-center">
+                                <i data-feather="instagram" class="w-4 h-4"></i>
+                            </a>
+                            <a href="https://vk.com/community" class="contact-btn w-10 h-10 rounded-full flex items-center justify-center">
+                                <i data-feather="message-square" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div data-aos="fade-left">
+                    <h3 class="font-heading text-2xl mb-6">Быстрое сообщение</h3>
+                    <div class="flex flex-wrap gap-3">
+                        <a href="https://wa.me/79526085865" class="contact-btn px-6 py-3 rounded-full text-light flex items-center gap-2 w-full sm:w-auto justify-center">
+                            <i data-feather="message-circle" class="w-4 h-4"></i> WhatsApp
+                        </a>
+                        <a href="https://t.me/+79526085865" class="contact-btn px-6 py-3 rounded-full text-light flex items-center gap-2 w-full sm:w-auto justify-center">
+                            <i data-feather="send" class="w-4 h-4"></i> Telegram
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 px-6 bg-dark">
+        <div class="max-w-6xl mx-auto text-center">
+            <p class="text-light text-sm opacity-70">© 2024 Angelina Scherbakova — Мастер перманентного макияжа. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+        
+        // Smooth scrolling for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+                
+                // Update active nav link
+                document.querySelectorAll('.nav-link').forEach(link => {
+                    link.classList.remove('active');
+                });
+                this.classList.add('active');
+            });
+        });
+        
+        // Mobile menu toggle
+        const mobileMenuButton = document.querySelector('button[aria-label="Toggle menu"]');
+        const mobileMenu = document.querySelector('.mobile-menu');
+        
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
